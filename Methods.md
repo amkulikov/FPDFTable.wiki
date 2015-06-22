@@ -1,4 +1,4 @@
-# Методы FPDFTable
+## Методы FPDFTable
 Если не нашли какие-то методы, то они есть в [документации FPDF](http://www.fpdf.org/en/doc/index.php).
 ### FPDFTable($orientation = 'P', $unit = 'mm', $size = 'A4', $encoding = 'windows-1251') 
 Конструктор класса FPDFTable.
