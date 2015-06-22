@@ -1,7 +1,7 @@
 # Поддерживаемые теги и их атрибуты
 
 ### table
-`<table border align width height bgcolor></table>`
+`<table align bgcolor border height width></table>`
 
 <table border="1">
       <tr> 
@@ -37,7 +37,7 @@
     </table>
 
 ### tr
-`<tr bgcolor repeat pbr knext></tr>`
+`<tr bgcolor knext pbr repeat></tr>`
 <table border="1">
       <tr> 
         <td align="center">Атрибут</td>
@@ -69,7 +69,7 @@
 Также тег <tr> может иметь все атрибуты, которые доступны для тега td. При наличии таких атрибутов, они будут распределены всем ячейкам, которые есть в этой строке.
 
 ### td
-`<td border align valign width height bgcolor colspan rowspan nowrap family size color></td>`
+`<td align bgcolor border color colspan family flex height hpad lh nowrap rowspan size valign vpad width></td>`
 
 <table border="1">
       <tr> 
@@ -80,26 +80,81 @@
       <tr> 
         <td>align</td>
         <td>left,center,right</td>
-        <td>Выравнивание таблицы относительно страницы</td>
+        <td>Выравнивание по горизонтали содержимого ячейки</td>
       </tr>
       <tr> 
         <td>bgcolor</td>
         <td>#xxxxxx</td>
-        <td>цвет фона таблицы (напр. bgcolor="#FF0000" - красный)</td>
+        <td>цвет фона ячейки (напр. bgcolor="#FF0000" - красный)</td>
       </tr>
       <tr> 
         <td>border</td>
-        <td>int >= 0</td>
-        <td>Толщина границ таблицы</td>
+        <td>int >= 0 или 'trbl'</td>
+        <td>Если число, то задаётся толщина границ ячейки. Если строка, то вида 'xxxx', где x = 0 или 1. Например '1010' нарисует только верхнюю и нижнюю границу, '1001' - только верхнюю и левую.</td>
+      </tr>
+      <tr>
+        <td>color</td>
+        <td>#xxxxxx</td>
+        <td>цвет текста ячейки (напр. bgcolor="#FF0000" - красный)</td>
+      </tr>
+      <tr> 
+        <td>colspan</td>
+        <td>int > 1</td>
+        <td>Кол-во объединяемых столбцов справа</td>
+      </tr>
+      <tr> 
+        <td>family</td>
+        <td>Arial, Times, ...</td>
+        <td>Название шрифта</td>
+      </tr>
+      <tr> 
+        <td>flex</td>
+        <td>float</td>
+        <td>Пропорции ячейки для занятия свободного места в ширину. Работает как css-flex. Есть смысл задавать только если задан table:width и отсутствует td:width</td>
       </tr>
       <tr> 
         <td>height</td>
+        <td>float</td>
+        <td>Высота ячейки</td>
+      </tr>
+      <tr> 
+        <td>hpad</td>
+        <td>float</td>
+        <td>Горизонтальные отступы текста от границ ячейки (по умолчанию = 1 или значению, переданному в SetCellPaddings())</td>
+      </tr>
+      <tr> 
+        <td>lh</td>
+        <td>float</td>
+        <td>Междустрочный интервал внутри ячейки (по умолчанию = 1 или значению, переданному в SetSpacing())</td>
+      </tr>
+      <tr> 
+        <td>nowrap</td>
+        <td>не указывается</td>
+        <td>В ячейке с этим атрибутом текст не будет автоматически переноситься.</td>
+      </tr>
+      <tr> 
+        <td>rowspan</td>
+        <td>int > 1</td>
+        <td>Кол-во объединяемых строк снизу</td>
+      </tr>
+      <tr> 
+        <td>size</td>
         <td>int</td>
-        <td>Высота таблицы</td>
+        <td>Размер шрифта</td>
+      </tr>
+      <tr> 
+        <td>valign</td>
+        <td>top,middle,bottom</td>
+        <td>Выравнивание по вертикали содержимого ячейки</td>
+      </tr>
+      <tr> 
+        <td>vpad</td>
+        <td>float</td>
+        <td>Вертикальные отступы текста от границ ячейки (по умолчанию = 1 или значению, переданному в SetCellPaddings())</td>
       </tr>
       <tr> 
         <td>width</td>
-        <td>int или int%</td>
-        <td>Ширина таблицы. Может быть задана как в абсолютных единицах (напр. width="240"), так и в процентах (напр. width="100%")</td>
+        <td>float</td>
+        <td>Ширина ячейки</td>
       </tr>
     </table>
