@@ -3,6 +3,7 @@
 Исходники и результаты есть в каталоге examples.
 
 ### Пример 1
+[Посмотреть результат](https://github.com/amkulikov/FPDFTable/blob/master/examples/example_1.pdf)
 
 	<?php
 	require_once './fpdftable.php';
@@ -70,6 +71,7 @@
 	?>
 
 ### Пример 2
+[Посмотреть результат](https://github.com/amkulikov/FPDFTable/blob/master/examples/example_2.pdf)
 
     <?php
     require_once './fpdftable.php';
