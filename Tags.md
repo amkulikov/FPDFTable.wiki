@@ -1,4 +1,4 @@
-# Поддерживаемые теги и их атрибуты
+## Разметка. Поддерживаемые теги и их атрибуты.
 
 ### table
 `<table align bgcolor border height width></table>`
