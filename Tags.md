@@ -143,6 +143,11 @@
         <td>Размер шрифта</td>
       </tr>
       <tr> 
+        <td>style</td>
+        <td>bold,italic,underline или b,i,u</td>
+        <td>Стиль шрифта. Для стиля должен быть подключен соответствующий шрифт.</td>
+      </tr>
+      <tr> 
         <td>valign</td>
         <td>top,middle,bottom</td>
         <td>Выравнивание по вертикали содержимого ячейки</td>
@@ -158,3 +163,46 @@
         <td>Ширина ячейки</td>
       </tr>
     </table>
+
+### font
+`<font family size color></font>`
+
+<table border="1">
+      <tr> 
+        <td align="center">Атрибут</td>
+        <td align="center">Допустимые значения</td>
+        <td align="center">Описание</td>
+      </tr>
+      <tr>
+        <td>color</td>
+        <td>#xxxxxx</td>
+        <td>цвет текста внутри тега(напр. bgcolor="#FF0000" - красный)</td>
+      </tr>
+      <tr> 
+        <td>family</td>
+        <td>Arial, Times, ...</td>
+        <td>Название шрифта</td>
+      </tr>
+      <tr> 
+        <td>size</td>
+        <td>int</td>
+        <td>Размер шрифта</td>
+      </tr>
+      <tr> 
+        <td>style</td>
+        <td>bold,italic,underline или b,i,u</td>
+        <td>Стиль шрифта. Для стиля должен быть подключен соответствующий шрифт.</td>
+      </tr>
+    </table>
+
+### img
+`<img src='/example.jpg' width='100' height='100'>`
+Для вставки изображения в ячейку.
+
+### br
+`<br>`
+Тег переноса строки.
+
+Все теги, которые не входят в вышеприведённый список, будут распознаны как `<br>`.
+
+Также можно использовать сущности `&nbsp;`,`&lt;` и `&gt;`
