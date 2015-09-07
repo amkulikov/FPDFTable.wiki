@@ -79,7 +79,7 @@
       </tr>
       <tr> 
         <td>align</td>
-        <td>left,center,right</td>
+        <td>left,center,right,justify</td>
         <td>Выравнивание по горизонтали содержимого ячейки</td>
       </tr>
       <tr> 
